@@ -1,0 +1,1 @@
+Doing the assignment "Project:Landing page" of the odin project foundation course
