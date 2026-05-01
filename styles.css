@@ -1,5 +1,71 @@
-.text {
-    font-size: 32px;
-    color: magenta;
-    font-weight: bold;
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto';
+}
+
+* {
+    outline: 2px solid magenta;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+}
+
+p {
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* awsome-website */
+.awsome-website {
+    display: flex;
+    justify-content: center;
+}
+
+.awsome-sign-up {
+    display: flex;
+    flex-direction: column;
+}
+
+/* random-info */
+.random-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.boxes-container{
+    display: flex;
+}
+
+/* Insp-quote-container */
+.insp-quote-container {
+    display: flex;
+    justify-content: center;
+}
+
+.insp-author {
+    display: flex;
+    justify-content: end;
+}
+
+/* Action-conteiner */
+.action-conteiner {
+    display: flex;
+    justify-content: center;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: center;
 }
